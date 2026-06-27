@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand-cream: #FDFBF8;
+  --color-brand-peach: #FFF3EB;
+  --color-brand-rose: #FBEEE6;
+  --color-brand-blush: #FFE4E1;
+  --color-brand-charcoal: #1E1A1A;
+  --color-brand-muted: #5D5452;
+  --color-brand-accent: #C38B7D;
+  --color-brand-border: #EFE4DC;
+}
+
+/* Base style resets */
+html, body {
+  scroll-behavior: smooth;
+  background-color: #FDFBF8;
+  color: #1E1A1A;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
